@@ -1,3 +1,7 @@
 echo "We are trying this practical from linux EC2"
 echo "We are from batch-33 and learning git/gihub"
+echo "We are learning Branching"
+echo "Git fork and git clone"
+echo "I am learning Git"
+echo "I am proud of my self"
 echo "I am learning branching in git and github"
